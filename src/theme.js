@@ -8,7 +8,7 @@ const PrimaryMainTheme = createTheme({
       contrastText: "#ffffff",
     },
     secondary: {
-      main: "#272534",
+      main: "#e7d8c8",
     },
     background: {
       default: "#272534",
