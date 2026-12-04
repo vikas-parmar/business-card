@@ -1,34 +1,28 @@
-# [Business Card Portfolio](https://github.com/vikas-parmar/business-card/) :card_file_box:
+# Vikas Parmar — Applied AI & Full-Stack Product Engineer
 
-## Description
-:pushpin: Business Card, A React Web App made with ViteJS tool. It is based on digital business cards. It is a solo project from scrimba to devlop good understanding on reactjs. Building this project helps in grasp react fundamentals and material UI's components like Container, Box and Stack. I also added cool icons from Material UI Icons.
+[Vikas Parmar](https://vikasparmar.com) is an applied AI and full-stack product engineer, product builder, and founder of Occyra. He builds web and SaaS products end to end, combining product engineering, backend infrastructure, and practical AI workflows.
 
-## Technologies Used
+Vikas is focused on turning ideas into useful products and helping those products get discovered through search and AI answers. Learn more about his [background](https://vikasparmar.com/about), [ventures](https://vikasparmar.com/ventures), and [work](https://vikasparmar.com).
 
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![CSS BADGE](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)
-![GIT BADGE](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GITHUB BADGE](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
+## Work & ventures
+
+- **[Occyra](https://www.occyra.com/)** — An independently founded product for creating digital invitations, event pages, and RSVPs.
+- **[KeepScene](https://keepscene.com/)** — An event photo-sharing platform and photography studio operating system that Vikas is co-building.
+
+## Areas of work
+
+Applied AI, full-stack software engineering, SaaS product development, AI integrations and workflows, product architecture, and technical SEO, AEO, and GEO.
+
+## Portfolio & contact
+
+- Portfolio: [vikasparmar.com](https://vikasparmar.com)
+- Get in touch: [vikasparmar.com/contact](https://vikasparmar.com/contact) or [office.vikasparmar@gmail.com](mailto:office.vikasparmar@gmail.com)
 
 
-## What I learn from this project
-- React Components: Creating reusable components and use them to build a dynamic and interactive card display.
-- CSS Styling: Styling components using CSS in React.
-- Deployment: How to deploy React project to a hosting service or platform.
+## Find Vikas online
 
-## Optimizations
-When I improve this repository, I'll add some more features such as downloading or sharing the card.
-I want to include a form where users can input their personal and professional information (such as their name, title, profile, contact information, and social media handles), and then generates a stylized business card based on that information.
+[GitHub](https://github.com/vikas-parmar) · [LinkedIn](https://www.linkedin.com/in/heyvikasparmar) · [X](https://x.com/heyvikasparmar) · [Instagram](https://www.instagram.com/heyvikasparmar) · [YouTube](https://www.youtube.com/@heyvikasparmar) · [Threads](https://www.threads.com/@heyvikasparmar) · [DEV](https://dev.to/heyvikasparmar)
 
-## Links
-- GitHub: [Business Card](https://github.com/vikas-parmar/business-card/)
-- Live Site: [Business Card](https://business-card-vikas-parmar.vercel.app/)
+## About this repository
 
-## Author
-- GitHub: [Vikas Parmar](https://github.com/vikas-parmar)
-- LinkedIn: [Vikas Parmar](https://www.linkedin.com/in/vikas-parmar/)
+This repository contains the source for Vikas's responsive digital business card, built with React, Vite, and Material UI. It presents his profile, bio, contact details, and social links.
